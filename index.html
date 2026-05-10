@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <title>Pahlawan Aceh</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+
+<div class="header">
+  <h1>Pahlawan Aceh</h1>
+  <p>Cut Nyak Dien &amp; Teuku Umar</p>
+</div>
+
+<div class="container">
+
+  <div class="sidebar">
+    <h3>GAMBARAN UMUM</h3>
+    <button onclick="goTo(0)" id="nav-0" class="aktif"><i class="fa-solid fa-house" style="color: rgb(137, 85, 44);"></i> Beranda</button>
+    <button onclick="goTo(1)" id="nav-1"><i class="fa-solid fa-book" style="color: rgb(137, 85, 44);"></i> Latar Belakang</button>
+
+    <h3>SEJARAH</h3>
+    <button onclick="goTo(2)" id="nav-2"><i class="fa-solid fa-crown" style="color: rgb(137, 85, 44);"></i> Masa Kejayaan</button>
+    <button onclick="goTo(3)" id="nav-3"><i class="fa-solid fa-lightbulb" style="color: rgb(137, 85, 44);"></i>  Strategi Perang</button>
+    <button onclick="goTo(4)" id="nav-4"><i class="fa-solid fa-cloud-rain" style="color: rgb(137, 85, 44);"></i> Masa Keruntuhan</button>
+
+    <h3>WARISAN</h3>
+    <button onclick="goTo(5)" id="nav-5"><i class="fa-solid fa-monument" style="color: rgb(137, 85, 44);"></i> Peninggalan</button>
+  </div>
+
+  <div class="konten">
+
+    <div class="slide aktif" id="slide-0">
+      <h2><i class="fa-solid fa-house" style="color: rgb(137, 85, 44);"></i> Beranda</h2>
+      <p>Selamat datang di website sejarah pahlawan Aceh. Di sini kamu bisa belajar tentang dua pahlawan nasional yang berjuang melawan penjajah Belanda di tanah Aceh.</p>
+
+      <div class="dua-kolom">
+        <div class="kotak">
+          <h3>Cut Nyak Dien</h3>
+          <p>± 1848 – 1908</p>
+          <p>Pahlawan Nasional Indonesia. Perempuan pejuang yang tidak pernah menyerah meskipun dalam keadaan sakit dan usia tua.</p>
+        </div>
+        <div class="kotak">
+          <h3>Teuku Umar</h3>
+          <p>± 1854 – 1899</p>
+          <p>Pahlawan Nasional Indonesia. Panglima perang cerdik yang menjadi ancaman terbesar bagi penjajah Belanda di Aceh.</p>
+        </div>
+      </div>
+
+      <p>Perang Aceh berlangsung dari tahun 1873 hingga 1904. Perang ini adalah konflik terpanjang yang pernah dihadapi Belanda di Indonesia.</p>
+
+      <div class="nav-bawah">
+        <button disabled>&#8592; Sebelumnya</button>
+        <span>Halaman 1 dari 6</span>
+        <button onclick="navigate(1)">Berikutnya &#8594;</button>
+      </div>
+    </div>
+
+    <div class="slide" id="slide-1">
+      <h2><i class="fa-solid fa-book" style="color: rgb(137, 85, 44);"></i> Latar Belakang</h2>
+
+      <div class="dua-kolom">
+        <div class="kotak">
+          <h3>Cut Nyak Dien</h3>
+          <p>Lahir di Lampadang, Aceh Besar sekitar tahun 1848. Ia adalah putri dari seorang pemimpin adat. Suami pertamanya, Teuku Ibrahim Lamnga, gugur di medan perang pada tahun 1878. Lalu ia menikah dengan Teuku Umar pada tahun 1880.</p>
+        </div>
+        <div class="kotak">
+          <h3>Teuku Umar</h3>
+          <p>Lahir di Meulaboh sekitar tahun 1854. Ia adalah putra dari seorang pemimpin adat. Sejak muda dikenal berani dan berjiwa pemimpin. Menikahi Cut Nyak Dien pada tahun 1880 dan bersama-sama berjuang melawan Belanda.</p>
+        </div>
+      </div>
+
+      <div class="kotak">
+        <h3>Konteks Perang Aceh (1873 – 1904)</h3>
+        <p>Belanda menyerang Kesultanan Aceh pada tahun 1873. Mereka mengincar kekayaan lada Aceh dan posisi strategisnya di Selat Malaka. Perang ini menjadi perang terpanjang dan paling mahal dalam sejarah penjajahan Belanda di Indonesia.</p>
+      </div>
+
+      <div>
+        <span class="label">Perang dimulai tahun 1873</span>
+        <span class="label">Aceh penghasil lada terbesar</span>
+        <span class="label">Selat Malaka jalur perdagangan</span>
+        <span class="label">Konflik terpanjang Belanda</span>
+      </div>
+
+      <div class="nav-bawah">
+        <button onclick="navigate(-1)">&#8592; Sebelumnya</button>
+        <span>Halaman 2 dari 6</span>
+        <button onclick="navigate(1)">Berikutnya &#8594;</button>
+      </div>
+    </div>
+
+    <!-- SLIDE 2: MASA KEJAYAAN -->
+    <div class="slide" id="slide-2">
+      <h2><i class="fa-solid fa-crown" style="color: rgb(137, 85, 44);"></i> Masa Kejayaan</h2>
+
+      <div class="kotak">
+        <h3>Kejayaan Cut Nyak Dien</h3>
+        <p>Setelah suami pertamanya gugur pada tahun 1878, Cut Nyak Dien tidak menyerah. Ia terus berjuang bersama Teuku Umar dan menjadi simbol semangat perempuan Aceh. Meskipun menderita sakit mata dan rematik, ia tetap menyemangati para pejuang.</p>
+      </div>
+
+      <div class="kotak">
+        <h3>Kejayaan Teuku Umar</h3>
+        <p>Pada tahun 1893, Teuku Umar pura-pura menyerah kepada Belanda. Ia mengambil 800 pucuk senjata dan 8 ton peluru, lalu balik melawan Belanda lagi. Belanda menyebut ini sebagai pengkhianatan, tapi rakyat Aceh menganggapnya sebagai kemenangan besar.</p>
+      </div>
+
+      <div class="kotak">
+        <h3>Garis Waktu Kejayaan</h3>
+        <p><i class="fa-solid fa-calendar" style="color: rgb(0, 0, 0);"></i> 1878 – Cut Nyak Dien bertekad terus berjuang setelah suaminya gugur</p>
+        <p><i class="fa-solid fa-calendar" style="color: rgb(0, 0, 0);"></i> 1880 – Cut Nyak Dien menikah dengan Teuku Umar, keduanya berjuang bersama</p>
+        <p><i class="fa-solid fa-calendar" style="color: rgb(0, 0, 0);"></i> 1893 – Teuku Umar berhasil menipu Belanda dan mengambil senjata</p>
+        <p><i class="fa-solid fa-calendar" style="color: rgb(0, 0, 0);"></i> 1896 – Teuku Umar mengulangi taktik yang sama untuk kedua kalinya</p>
+      </div>
+
+      <div class="nav-bawah">
+        <button onclick="navigate(-1)">&#8592; Sebelumnya</button>
+        <span>Halaman 3 dari 6</span>
+        <button onclick="navigate(1)">Berikutnya &#8594;</button>
+      </div>
+    </div>
+
+    <!-- SLIDE 3: STRATEGI PERANG -->
+    <div class="slide" id="slide-3">
+      <h2><i class="fa-solid fa-lightbulb" style="color: rgb(137, 85, 44);"></i> Strategi Perang</h2>
+
+      <div class="kotak">
+        <h3>Strategi Cut Nyak Dien</h3>
+        <p><strong>1. Perang Gerilya di Hutan</strong><br>
+        Cut Nyak Dien dan pasukannya berpindah-pindah di dalam hutan Aceh. Mereka menghindari pertempuran langsung dengan pasukan Belanda yang lebih besar.</p>
+        <br>
+        <p><strong>2. Penyemangat Pasukan</strong><br>
+        Perannya adalah menjaga semangat para pejuang tetap tinggi. Doa dan keberaniannya menjadi motivasi bagi seluruh pasukan Aceh.</p>
+      </div>
+
+      <div class="kotak">
+        <h3>Strategi Teuku Umar</h3>
+        <p><strong>1. Pura-Pura Menyerah</strong><br>
+        Teuku Umar dua kali berpura-pura menyerah kepada Belanda untuk mendapatkan senjata dan peluru, lalu kembali melawan.</p>
+        <br>
+        <p><strong>2. Serangan Mendadak</strong><br>
+        Menyerang pos Belanda secara tiba-tiba dengan pasukan kecil yang bergerak cepat, lalu menghilang ke hutan sebelum bantuan Belanda datang.</p>
+        <br>
+        <p><strong>3. Jaringan Informasi</strong><br>
+        Membangun jaringan mata-mata dari penduduk setempat agar selalu tahu pergerakan pasukan Belanda.</p>
+      </div>
+
+      <div class="nav-bawah">
+        <button onclick="navigate(-1)">&#8592; Sebelumnya</button>
+        <span>Halaman 4 dari 6</span>
+        <button onclick="navigate(1)">Berikutnya &#8594;</button>
+      </div>
+    </div>
+
+    <!-- SLIDE 4: MASA KERUNTUHAN -->
+    <div class="slide" id="slide-4">
+      <h2><i class="fa-solid fa-cloud-rain" style="color: rgb(137, 85, 44);"></i> Masa Keruntuhan</h2>
+
+      <div class="kotak">
+        <h3>Gugurnya Teuku Umar (1899)</h3>
+        <p>Pada tanggal 11 Februari 1899, Teuku Umar gugur ditembak oleh pasukan Belanda di Meulaboh. Ia diserang secara mendadak saat sedang tidak berjaga. Kematiannya menjadi pukulan besar bagi perlawanan rakyat Aceh.</p>
+      </div>
+
+      <div class="kotak">
+        <h3>Penangkapan Cut Nyak Dien (1905)</h3>
+        <p>Setelah Teuku Umar gugur, Cut Nyak Dien terus berjuang sendirian meski kondisi kesehatannya sangat buruk. Pada tahun 1905, ia dikhianati oleh pengikutnya sendiri bernama Pang Laot yang kasihan melihat kondisinya. Ia lalu ditangkap Belanda dan diasingkan ke Sumedang, Jawa Barat. Cut Nyak Dien wafat di sana pada tanggal 6 November 1908.</p>
+      </div>
+
+      <div class="kotak">
+        <h3>Penyebab Keruntuhan</h3>
+        <p>Belanda menggunakan strategi baru yang lebih kejam di bawah pimpinan Van Heutsz, yaitu menyerang langsung ke dalam hutan, memutus jalur makanan dan senjata para pejuang, serta mengadu domba para pemimpin adat Aceh.</p>
+      </div>
+
+      <div>
+        <span class="label">1899 – Teuku Umar gugur</span>
+        <span class="label">1905 – Cut Nyak Dien ditangkap</span>
+        <span class="label">Diasingkan ke Sumedang</span>
+        <span class="label">Wafat 6 November 1908</span>
+      </div>
+
+      <div class="nav-bawah">
+        <button onclick="navigate(-1)">&#8592; Sebelumnya</button>
+        <span>Halaman 5 dari 6</span>
+        <button onclick="navigate(1)">Berikutnya &#8594;</button>
+      </div>
+    </div>
+
+    <!-- SLIDE 5: PENINGGALAN -->
+    <div class="slide" id="slide-5">
+      <h2><i class="fa-solid fa-monument" style="color: rgb(137, 85, 44);"></i> Peninggalan</h2>
+
+      <div class="dua-kolom">
+        <div class="kotak">
+          <h3><i class="fa-solid fa-feather" style="color: rgb(0, 0, 0);"></i> Makam Bersejarah</h3>
+          <p>Makam Cut Nyak Dien ada di Sumedang, Jawa Barat. Makam Teuku Umar ada di Meulaboh, Aceh Barat. Keduanya sering dikunjungi sebagai tempat ziarah dan wisata sejarah.</p>
+        </div>
+        <div class="kotak">
+          <h3><i class="fa-solid fa-medal" style="color: rgb(0, 0, 0);"></i> Pahlawan Nasional</h3>
+          <p>Cut Nyak Dien ditetapkan sebagai Pahlawan Nasional oleh Presiden Soekarno pada tahun 1964. Teuku Umar juga diakui sebagai Pahlawan Nasional Indonesia.</p>
+        </div>
+      </div>
+
+      <div class="dua-kolom">
+        <div class="kotak">
+          <h3><i class="fa-solid fa-film" style="color: rgb(0, 0, 0);"></i> Film & Budaya</h3>
+          <p>Ada film berjudul "Cut Nyak Dien" yang dibuat pada tahun 1988 dan memenangkan banyak penghargaan. Kisah mereka juga ada di buku pelajaran, novel, dan pertunjukan seni.</p>
+        </div>
+        <div class="kotak">
+          <h3><i class="fa-solid fa-school" style="color: rgb(0, 0, 0);"></i> Nama Jalan & Sekolah</h3>
+          <p>Nama Cut Nyak Dien dan Teuku Umar dipakai untuk nama jalan, sekolah, rumah sakit, dan bangunan penting di banyak kota di Indonesia.</p>
+        </div>
+      </div>
+
+      <div class="kotak">
+        <h3><i class="fa-solid fa-person-skating" style="color: rgb(0, 0, 0);"></i> Semangat yang Terus Hidup</h3>
+        <p>Perjuangan Cut Nyak Dien dan Teuku Umar mengajarkan kita untuk tidak pernah menyerah meskipun dalam keadaan susah. Semangat mereka terus menginspirasi generasi muda Indonesia hingga hari ini.</p>
+      </div>
+
+      <div class="nav-bawah">
+        <button onclick="navigate(-1)">&#8592; Sebelumnya</button>
+        <span>Halaman 6 dari 6</span>
+        <button disabled>Berikutnya &#8594;</button>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
